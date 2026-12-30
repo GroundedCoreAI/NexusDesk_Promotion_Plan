@@ -7,7 +7,7 @@ from fontTools.ttLib import TTFont
 src=Path(__file__).resolve().parent
 root=src.parent
 episodes=[[line.split('|') for line in block.splitlines()] for block in (src/'cards.txt').read_text().strip().split('\n\n')]
-assert len(episodes)==20 and all([len(r) for r in ep]==[4,4,5,4,4,5,4,4] for ep in episodes)
+assert len(episodes)==20 and all([len(r) for r in ep]==[4,4,5,4,4,5,4,4] for ep in episodes[1:])
 poses=[-1,-2,0,1,2,3,4,5,6,7,-3,9,10,11,12,-4,13,14,15,-4]
 labels=['','现场故事','图解原理','对照看','关键细节','进一步想想','NexusDesk 实验','本期结论']
 refs=(src/'references.txt').read_text().splitlines()
@@ -42,6 +42,11 @@ orange='#ff7724'
 white='#ffffff'
 def render(pair):
     k,j=pair
+    if k==1:
+        if j==0:
+            import ep01
+            ep01.make()
+        return
     ep=episodes[k-1]
     a,b,topic,deck=ep[0]
     title,*items,body=ep[j]

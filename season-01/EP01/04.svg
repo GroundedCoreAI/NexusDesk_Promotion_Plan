@@ -1,1 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="1920" viewBox="0 0 720 960"><defs><linearGradient id="sky" x2="0.8" y2="1"><stop stop-color="#deebff"/><stop offset=".68" stop-color="#fff"/></linearGradient></defs><rect x="0" y="0" width="720" height="960" rx="0" fill="#f6f8fd"/><rect x="48" y="36" width="32" height="32" rx="8" fill="#124cdb"/><circle cx="71" cy="44" r="5" fill="#ff7724"/><text x="92" y="62" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" text-anchor="start" fill="#0e1e39">AI 创业实验室</text><text x="672" y="61" font-family="Noto Sans CJK SC" font-size="21" font-weight="700" text-anchor="end" fill="#0e1e39">EP 01   /   语言模型</text><rect x="48" y="91" width="624" height="2" rx="0" fill="#b7c7e0"/><rect x="48" y="874" width="624" height="2" rx="0" fill="#b7c7e0"/><text x="48" y="922" font-family="Noto Sans CJK SC" font-size="20" font-weight="700" text-anchor="start" fill="#0e1e39">NexusDesk</text><rect x="420" y="909" width="16" height="6" rx="3" fill="#b7c7e0"/><rect x="440" y="909" width="16" height="6" rx="3" fill="#b7c7e0"/><rect x="460" y="909" width="16" height="6" rx="3" fill="#b7c7e0"/><rect x="480" y="909" width="16" height="6" rx="3" fill="#ff7724"/><rect x="500" y="909" width="16" height="6" rx="3" fill="#b7c7e0"/><rect x="520" y="909" width="16" height="6" rx="3" fill="#b7c7e0"/><rect x="540" y="909" width="16" height="6" rx="3" fill="#b7c7e0"/><rect x="560" y="909" width="16" height="6" rx="3" fill="#b7c7e0"/><text x="672" y="922" font-family="Noto Sans CJK SC" font-size="21" font-weight="700" text-anchor="end" fill="#0e1e39">04 / 08</text><rect x="50" y="138" width="8" height="24" rx="0" fill="#ff7724"/><text x="72" y="159" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" text-anchor="start" fill="#124cdb">对照看</text><text x="671" y="158" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" text-anchor="end" fill="#0e1e39">拾光灯发布会   /   模拟案例</text><text x="45" y="245" font-family="Noto Sans CJK SC" font-size="57" font-weight="700" text-anchor="start" fill="#0e1e39">哪个「灯」？</text><rect x="48" y="294" width="624" height="126" rx="18" fill="#deebff"/><text x="93" y="368" font-family="Noto Sans CJK SC" font-size="32" font-weight="700" text-anchor="middle" fill="#124cdb">A</text><rect x="133" y="336" width="2" height="45" rx="0" fill="#b7c7e0"/><text x="158" y="368.0" font-family="Noto Sans CJK SC" font-size="32" font-weight="700" text-anchor="start" fill="#0e1e39">路口的灯 → 交通</text><rect x="48" y="437" width="624" height="126" rx="18" fill="#163461"/><text x="93" y="511" font-family="Noto Sans CJK SC" font-size="32" font-weight="700" text-anchor="middle" fill="#ffcd81">B</text><rect x="133" y="479" width="2" height="45" rx="0" fill="#b7c7e0"/><text x="158" y="511.0" font-family="Noto Sans CJK SC" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">书桌的灯 → 阅读</text><text x="49" y="683.24" font-family="Noto Sans CJK SC" font-size="34" font-weight="400" text-anchor="start" fill="#0e1e39">同一个字，放进不同句子，含义就变了。</text><text x="49" y="734.24" font-family="Noto Sans CJK SC" font-size="34" font-weight="400" text-anchor="start" fill="#0e1e39">注意力机制让不同位置的信息互相影响，</text><text x="49" y="785.24" font-family="Noto Sans CJK SC" font-size="34" font-weight="400" text-anchor="start" fill="#0e1e39">帮模型结合前文理解这个字。</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1920" viewBox="0 0 720 960">
+<rect x="0" y="0" width="720" height="960" rx="0" fill="#F5F7FC"/>
+<rect x="46" y="39" width="28" height="28" rx="7" fill="#154FE6"/>
+<circle cx="68" cy="44" r="5" fill="#FF712D"/>
+<text x="88" y="62" font-size="23" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">AI 创业实验室</text>
+<text x="674" y="61" font-size="22" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">图解 AI    /    EP 01</text>
+<rect x="46" y="88" width="628" height="2" rx="0" fill="#ccd5e6"/>
+<text x="46" y="144" font-size="24" fill="#154FE6" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">03    /    词嵌入    EMBEDDING</text>
+<text x="43" y="224" font-size="53" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">编号 36 有什么用？</text>
+<text x="46" y="288" font-size="29" fill="#465977" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start">模型用编号查表，取出「苹果」对应的一组数。</text>
+<rect x="46" y="874" width="628" height="2" rx="0" fill="#ccd5e6"/>
+<text x="46" y="924" font-size="23" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">NexusDesk</text>
+<rect x="254" y="912" width="21" height="6" rx="3" fill="#becde9"/>
+<rect x="281" y="912" width="21" height="6" rx="3" fill="#becde9"/>
+<rect x="308" y="912" width="21" height="6" rx="3" fill="#becde9"/>
+<rect x="335" y="912" width="21" height="6" rx="3" fill="#FF712D"/>
+<rect x="362" y="912" width="21" height="6" rx="3" fill="#becde9"/>
+<rect x="389" y="912" width="21" height="6" rx="3" fill="#becde9"/>
+<rect x="416" y="912" width="21" height="6" rx="3" fill="#becde9"/>
+<rect x="443" y="912" width="21" height="6" rx="3" fill="#becde9"/>
+<text x="674" y="924" font-size="22" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">04  /  08</text>
+<rect x="46" y="334" width="628" height="355" rx="22" fill="#FFFFFF"/>
+<text x="123" y="391" font-size="32" fill="#465977" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">35</text>
+<text x="269" y="391" font-size="32" fill="#465977" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">0.1</text>
+<text x="421" y="391" font-size="32" fill="#465977" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">0.7</text>
+<text x="566" y="391" font-size="32" fill="#465977" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">−0.2</text>
+<rect x="70" y="425" width="580" height="66" rx="12" fill="#154FE6"/>
+<text x="123" y="468" font-size="32" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">36</text>
+<text x="269" y="468" font-size="32" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">0.8</text>
+<text x="421" y="468" font-size="32" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">−0.3</text>
+<text x="566" y="468" font-size="32" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">0.5</text>
+<text x="123" y="545" font-size="32" fill="#465977" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">37</text>
+<text x="269" y="545" font-size="32" fill="#465977" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">−0.6</text>
+<text x="421" y="545" font-size="32" fill="#465977" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">0.2</text>
+<text x="566" y="545" font-size="32" fill="#465977" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">0.4</text>
+<path d="M70 457 H57 V617 H68" fill="none" stroke="#FF712D" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M62 617 L72 617" fill="none" stroke="#FF712D" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M72 617 l-9.553005582588671 7.262236868832474" fill="none" stroke="#FF712D" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M72 617 l-9.553005582588671 -7.262236868832474" fill="none" stroke="#FF712D" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<text x="81" y="632" font-size="37" fill="#154FE6" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">苹果</text>
+<path d="M188 618 H225" fill="none" stroke="#FF712D" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<text x="253" y="632" font-size="35" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">[ 0.8,  −0.3,  0.5 ]</text>
+<text x="360" y="673" font-size="21" fill="#465977" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">简化为 3 个数，数值仅作示意</text>
+<rect x="46" y="728" width="7" height="104" rx="3" fill="#FF712D"/>
+<text x="72" y="767" font-size="33" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">这组数叫向量，训练会调整它。</text>
+<text x="72" y="823" font-size="30" fill="#465977" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start">同一个编号，每次都能查到同一组初始数值。</text></svg>

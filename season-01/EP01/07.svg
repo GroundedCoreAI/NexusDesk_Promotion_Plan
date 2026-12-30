@@ -1,1 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="1920" viewBox="0 0 720 960"><defs><linearGradient id="sky" x2="0.8" y2="1"><stop stop-color="#deebff"/><stop offset=".68" stop-color="#fff"/></linearGradient></defs><rect x="0" y="0" width="720" height="960" rx="0" fill="#0c2146"/><rect x="48" y="36" width="32" height="32" rx="8" fill="#ffffff"/><circle cx="71" cy="44" r="5" fill="#ff7724"/><text x="92" y="62" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" text-anchor="start" fill="#ffffff">AI 创业实验室</text><text x="672" y="61" font-family="Noto Sans CJK SC" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">EP 01   /   语言模型</text><rect x="48" y="91" width="624" height="2" rx="0" fill="#748dc7"/><rect x="48" y="874" width="624" height="2" rx="0" fill="#748dc7"/><text x="48" y="922" font-family="Noto Sans CJK SC" font-size="20" font-weight="700" text-anchor="start" fill="#ffffff">NexusDesk</text><rect x="420" y="909" width="16" height="6" rx="3" fill="#748dc7"/><rect x="440" y="909" width="16" height="6" rx="3" fill="#748dc7"/><rect x="460" y="909" width="16" height="6" rx="3" fill="#748dc7"/><rect x="480" y="909" width="16" height="6" rx="3" fill="#748dc7"/><rect x="500" y="909" width="16" height="6" rx="3" fill="#748dc7"/><rect x="520" y="909" width="16" height="6" rx="3" fill="#748dc7"/><rect x="540" y="909" width="16" height="6" rx="3" fill="#ff7724"/><rect x="560" y="909" width="16" height="6" rx="3" fill="#748dc7"/><text x="672" y="922" font-family="Noto Sans CJK SC" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">07 / 08</text><rect x="50" y="138" width="8" height="24" rx="0" fill="#ff7724"/><text x="72" y="159" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" text-anchor="start" fill="#ffca82">NexusDesk 实验</text><text x="671" y="158" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" text-anchor="end" fill="#ffffff">拾光灯发布会   /   模拟案例</text><text x="45" y="245" font-family="Noto Sans CJK SC" font-size="57" font-weight="700" text-anchor="start" fill="#ffffff">只改一个条件</text><rect x="48" y="288" width="624" height="282" rx="25" fill="#1852da"/><rect x="75" y="428" width="570" height="2" rx="0" fill="#8dbbff"/><text x="93" y="368" font-family="Noto Sans CJK SC" font-size="32" font-weight="700" text-anchor="middle" fill="#ffcd81">1</text><rect x="133" y="336" width="2" height="45" rx="0" fill="#748dc7"/><text x="158" y="368.0" font-family="Noto Sans CJK SC" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">第一轮  只给产品名</text><text x="93" y="511" font-family="Noto Sans CJK SC" font-size="32" font-weight="700" text-anchor="middle" fill="#ffcd81">2</text><rect x="133" y="479" width="2" height="45" rx="0" fill="#748dc7"/><text x="158" y="511.0" font-family="Noto Sans CJK SC" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">第二轮  补充「为夜读设计」</text><text x="49" y="683.24" font-family="Noto Sans CJK SC" font-size="34" font-weight="400" text-anchor="start" fill="#ffffff">在 NexusDesk 里给小 N 选好模型，开两</text><text x="49" y="734.24" font-family="Noto Sans CJK SC" font-size="34" font-weight="400" text-anchor="start" fill="#ffffff">段新对话。比较两稿里哪些词来自你的资</text><text x="49" y="785.24" font-family="Noto Sans CJK SC" font-size="34" font-weight="400" text-anchor="start" fill="#ffffff">料，哪些是它自由发挥的。</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1920" viewBox="0 0 720 960">
+<rect x="0" y="0" width="720" height="960" rx="0" fill="#F5F7FC"/>
+<rect x="46" y="39" width="28" height="28" rx="7" fill="#154FE6"/>
+<circle cx="68" cy="44" r="5" fill="#FF712D"/>
+<text x="88" y="62" font-size="23" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">AI 创业实验室</text>
+<text x="674" y="61" font-size="22" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">图解 AI    /    EP 01</text>
+<rect x="46" y="88" width="628" height="2" rx="0" fill="#ccd5e6"/>
+<text x="46" y="144" font-size="24" fill="#154FE6" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">06    /    训练与生成    TRAINING</text>
+<text x="43" y="224" font-size="53" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">模型怎么学会接话？</text>
+<text x="46" y="288" font-size="30" fill="#465977" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start">训练时，原文就能提供练习题和参考答案。</text>
+<rect x="46" y="874" width="628" height="2" rx="0" fill="#ccd5e6"/>
+<text x="46" y="924" font-size="23" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">NexusDesk</text>
+<rect x="254" y="912" width="21" height="6" rx="3" fill="#becde9"/>
+<rect x="281" y="912" width="21" height="6" rx="3" fill="#becde9"/>
+<rect x="308" y="912" width="21" height="6" rx="3" fill="#becde9"/>
+<rect x="335" y="912" width="21" height="6" rx="3" fill="#becde9"/>
+<rect x="362" y="912" width="21" height="6" rx="3" fill="#becde9"/>
+<rect x="389" y="912" width="21" height="6" rx="3" fill="#becde9"/>
+<rect x="416" y="912" width="21" height="6" rx="3" fill="#FF712D"/>
+<rect x="443" y="912" width="21" height="6" rx="3" fill="#becde9"/>
+<text x="674" y="924" font-size="22" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">07  /  08</text>
+<rect x="46" y="332" width="628" height="181" rx="18" fill="#FFFFFF"/>
+<text x="73" y="382" font-size="25" fill="#465977" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">原文</text>
+<text x="71" y="462" font-size="37" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">我咬了一口苹果，味道很</text>
+<rect x="529" y="405" width="83" height="76" rx="12" fill="#154FE6"/>
+<text x="570.5" y="458.4" font-size="44" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">甜</text>
+<path d="M72 487 H511" fill="none" stroke="#FF712D" stroke-width="5" stroke-linecap="round" opacity="1"/>
+<rect x="46" y="559" width="187" height="73" rx="12" fill="#DFE9FF"/>
+<text x="139.5" y="604.95" font-size="27" fill="#154FE6" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">看前文预测</text>
+<path d="M237 596 L259 596" fill="none" stroke="#154FE6" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M259 596 l-9.553005582588671 7.262236868832474" fill="none" stroke="#154FE6" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M259 596 l-9.553005582588671 -7.262236868832474" fill="none" stroke="#154FE6" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<rect x="266" y="559" width="187" height="73" rx="12" fill="#DFE9FF"/>
+<text x="359.5" y="604.95" font-size="27" fill="#154FE6" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">对照原文</text>
+<path d="M457 596 L479 596" fill="none" stroke="#154FE6" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M479 596 l-9.553005582588671 7.262236868832474" fill="none" stroke="#154FE6" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M479 596 l-9.553005582588671 -7.262236868832474" fill="none" stroke="#154FE6" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<rect x="486" y="559" width="187" height="73" rx="12" fill="#DFE9FF"/>
+<text x="579.5" y="604.95" font-size="27" fill="#154FE6" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">调整参数</text>
+<text x="360" y="683" font-size="25" fill="#465977" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">给「甜」的概率越低，这道题就扣分越多。</text>
+<text x="46" y="753" font-size="33" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">训练时调参数，平时回答用学到的参数。</text>
+<text x="46" y="806" font-size="30" fill="#102040" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start">从大量例子里，模型还能学到解题步骤，有时</text>
+<text x="46" y="849" font-size="30" fill="#102040" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start">能把它们用在新题上。答对与否仍需检验。</text></svg>

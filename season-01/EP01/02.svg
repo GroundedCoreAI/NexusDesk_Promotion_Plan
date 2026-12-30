@@ -1,1 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="1920" viewBox="0 0 720 960"><defs><linearGradient id="sky" x2="0.8" y2="1"><stop stop-color="#deebff"/><stop offset=".68" stop-color="#fff"/></linearGradient></defs><rect x="0" y="0" width="720" height="960" rx="0" fill="#f2f6ff"/><rect x="48" y="36" width="32" height="32" rx="8" fill="#124cdb"/><circle cx="71" cy="44" r="5" fill="#ff7724"/><text x="92" y="62" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" text-anchor="start" fill="#0e1e39">AI 创业实验室</text><text x="672" y="61" font-family="Noto Sans CJK SC" font-size="21" font-weight="700" text-anchor="end" fill="#0e1e39">EP 01   /   语言模型</text><rect x="48" y="91" width="624" height="2" rx="0" fill="#b7c7e0"/><rect x="48" y="874" width="624" height="2" rx="0" fill="#b7c7e0"/><text x="48" y="922" font-family="Noto Sans CJK SC" font-size="20" font-weight="700" text-anchor="start" fill="#0e1e39">NexusDesk</text><rect x="420" y="909" width="16" height="6" rx="3" fill="#b7c7e0"/><rect x="440" y="909" width="16" height="6" rx="3" fill="#ff7724"/><rect x="460" y="909" width="16" height="6" rx="3" fill="#b7c7e0"/><rect x="480" y="909" width="16" height="6" rx="3" fill="#b7c7e0"/><rect x="500" y="909" width="16" height="6" rx="3" fill="#b7c7e0"/><rect x="520" y="909" width="16" height="6" rx="3" fill="#b7c7e0"/><rect x="540" y="909" width="16" height="6" rx="3" fill="#b7c7e0"/><rect x="560" y="909" width="16" height="6" rx="3" fill="#b7c7e0"/><text x="672" y="922" font-family="Noto Sans CJK SC" font-size="21" font-weight="700" text-anchor="end" fill="#0e1e39">02 / 08</text><rect x="50" y="138" width="8" height="24" rx="0" fill="#ff7724"/><text x="72" y="159" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" text-anchor="start" fill="#124cdb">现场故事</text><text x="671" y="158" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" text-anchor="end" fill="#0e1e39">拾光灯发布会   /   模拟案例</text><text x="45" y="245" font-family="Noto Sans CJK SC" font-size="57" font-weight="700" text-anchor="start" fill="#0e1e39">小 N 的第一天</text><rect x="48" y="292" width="624" height="272" rx="26" fill="#ffffff"/><clipPath id="frame"><rect x="65" y="322" width="211" height="211"/></clipPath><image x="65" y="322" width="422" height="422" xlink:href="../src/N.png" clip-path="url(#frame)"/><text x="292" y="408.44" font-family="Noto Sans CJK SC" font-size="33" font-weight="700" text-anchor="start" fill="#0e1e39">新品叫「拾光灯」。</text><text x="292" y="471.32" font-family="Noto Sans CJK SC" font-size="33" font-weight="700" text-anchor="start" fill="#124cdb">请帮我写一句广告。</text><text x="49" y="683.24" font-family="Noto Sans CJK SC" font-size="34" font-weight="400" text-anchor="start" fill="#0e1e39">我在筹备一场台灯发布会。新来的 AI 员</text><text x="49" y="734.24" font-family="Noto Sans CJK SC" font-size="34" font-weight="400" text-anchor="start" fill="#0e1e39">工小 N 只知道产品名，几秒后就交来</text><text x="49" y="785.24" font-family="Noto Sans CJK SC" font-size="34" font-weight="400" text-anchor="start" fill="#0e1e39">了第一稿。</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1920" viewBox="0 0 720 960">
+<rect x="0" y="0" width="720" height="960" rx="0" fill="#F5F7FC"/>
+<rect x="46" y="39" width="28" height="28" rx="7" fill="#154FE6"/>
+<circle cx="68" cy="44" r="5" fill="#FF712D"/>
+<text x="88" y="62" font-size="23" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">AI 创业实验室</text>
+<text x="674" y="61" font-size="22" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">图解 AI    /    EP 01</text>
+<rect x="46" y="88" width="628" height="2" rx="0" fill="#ccd5e6"/>
+<text x="46" y="144" font-size="24" fill="#154FE6" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">01    /    先猜一次</text>
+<text x="43" y="224" font-size="53" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">你会接哪个字？</text>
+<text x="46" y="288" font-size="30" fill="#465977" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start">看到问号，试着在心里填个字。</text>
+<rect x="46" y="874" width="628" height="2" rx="0" fill="#ccd5e6"/>
+<text x="46" y="924" font-size="23" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">NexusDesk</text>
+<rect x="254" y="912" width="21" height="6" rx="3" fill="#becde9"/>
+<rect x="281" y="912" width="21" height="6" rx="3" fill="#FF712D"/>
+<rect x="308" y="912" width="21" height="6" rx="3" fill="#becde9"/>
+<rect x="335" y="912" width="21" height="6" rx="3" fill="#becde9"/>
+<rect x="362" y="912" width="21" height="6" rx="3" fill="#becde9"/>
+<rect x="389" y="912" width="21" height="6" rx="3" fill="#becde9"/>
+<rect x="416" y="912" width="21" height="6" rx="3" fill="#becde9"/>
+<rect x="443" y="912" width="21" height="6" rx="3" fill="#becde9"/>
+<text x="674" y="924" font-size="22" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">02  /  08</text>
+<rect x="46" y="339" width="628" height="253" rx="24" fill="#FFFFFF"/>
+<text x="81" y="430" font-size="51" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">我咬了一口苹果，</text>
+<text x="81" y="531" font-size="51" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">味道很</text>
+<rect x="249" y="463" width="85" height="85" rx="13" fill="#DFE9FF"/>
+<text x="291" y="524" font-size="53" fill="#154FE6" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">？</text>
+<rect x="46" y="624" width="194" height="79" rx="12" fill="#154FE6"/>
+<text x="143.0" y="678.2" font-size="42" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">甜</text>
+<rect x="263" y="624" width="194" height="79" rx="12" fill="#DFE9FF"/>
+<text x="360.0" y="678.2" font-size="42" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">酸</text>
+<rect x="480" y="624" width="194" height="79" rx="12" fill="#DFE9FF"/>
+<text x="577.0" y="678.2" font-size="42" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">怪</text>
+<rect x="46" y="728" width="7" height="104" rx="3" fill="#FF712D"/>
+<text x="72" y="767" font-size="33" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">你能想到好几个答案。</text>
+<text x="72" y="823" font-size="30" fill="#465977" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start">大模型也会给各种接法打分。它怎么读题？</text></svg>

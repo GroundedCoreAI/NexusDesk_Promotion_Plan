@@ -2,14 +2,14 @@
 
 [第一期试读](EP01/) · [全季封面](covers.jpg) · [项目主页](https://github.com/GroundedCoreAI/nexusdesk)
 
-下载到本地后用浏览器打开 index.html，按左右键切换每期。每期 README 顶部至分隔线之间为发布稿，后面是逐页文字和延伸阅读。01.jpg 到 08.jpg 为 1440 × 1920 的成品。每期第 7 张为实验建议。
+下载到本地后用浏览器打开 index.html，按左右键切换每期。每期 README 顶部至分隔线之间为发布稿，后面是逐页文字和延伸阅读。01.jpg 到 08.jpg 为 1440 × 1920 的成品。第一期使用独立图解，实验在该期文末。其余各期第 7 张为实验建议。
 
 本季采用虚构的发布会故事。台灯参数、退票时间、名单与评测数字均为教学示例。没有连接生产系统或实测 NexusDesk。连接器、沙箱、后台核验、审批与回执等实验依赖具体部署和外部工具。演练时使用虚构资料、测试身份和模拟发送端。插画由 AI 生成，发布时请按所用平台的提示标识。
 
 
 ## 认识模型
 
-- [EP01 ｜ 大模型到底怎么思考？](EP01/)
+- [EP01 ｜ 大模型到底怎么写出一句话？](EP01/)
 - [EP02 ｜ AI 编的数字怎么这么真？](EP02/)
 - [EP03 ｜ 同一个 AI 怎么差这么多？](EP03/)
 - [EP04 ｜ 聊得越久 AI 越糊涂？](EP04/)
@@ -49,4 +49,4 @@ python3 src/index.py
 montage -define jpeg:size=600x800 EP*/01.jpg -tile 5x4 -geometry 420x560+5+5 covers.jpg
 ```
 
-只更新第一期可将第一条命令改为 `python3 src/build.py 1`。原始数据在 src/cards.txt，每期 8 行、各期之间空 1 行，竖线分栏。src/posts.txt 每行是一篇发布稿的两段正文。src/references.txt 和 build.py 中的 refids 对应技术阅读材料。重新生成会覆盖各期同名文件，先保存直接修改过的 SVG。SVG 使用相对路径引用 src 的两张插画，移动时保留目录结构。微信发布请选择 JPG。
+第一期的图中文字与布局在 src/ep01.py，技术说明在 src/ep01-notes.md。只更新第一期可将第一条命令改为 `python3 src/build.py 1`。原始数据在 src/cards.txt，每期 8 行、各期之间空 1 行，竖线分栏。src/posts.txt 每行是一篇发布稿的两段正文。src/references.txt 和 build.py 中的 refids 对应技术阅读材料。重新生成会覆盖各期同名文件，先保存直接修改过的 SVG。SVG 使用相对路径引用 src 的两张插画，移动时保留目录结构。微信发布请选择 JPG。
