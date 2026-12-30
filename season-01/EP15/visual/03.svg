@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="1920" viewBox="0 0 720 960">
+<rect x="0" y="0" width="720" height="960" rx="0" fill="#ffffff"/>
+<rect x="46" y="39" width="28" height="28" rx="7" fill="#124cdb"/>
+<circle cx="68" cy="44" r="5" fill="#ff7724"/>
+<text x="88" y="62" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" text-anchor="start" fill="#0e1e39">AI 创业实验室</text>
+<text x="674" y="61" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" text-anchor="end" fill="#0e1e39">图解 AI    /    EP 15</text>
+<rect x="46" y="88" width="628" height="2" rx="0" fill="#ccd7eb"/>
+<rect x="46" y="874" width="628" height="2" rx="0" fill="#ccd7eb"/>
+<text x="46" y="924" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" text-anchor="start" fill="#0e1e39">NexusDesk</text>
+<rect x="254" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="281" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="308" y="912" width="21" height="6" rx="3" fill="#ff7724"/>
+<rect x="335" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="362" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="389" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="416" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="443" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<text x="674" y="924" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" text-anchor="end" fill="#0e1e39">03  /  08</text>
+<text x="46" y="146" font-family="Noto Sans CJK SC" font-size="25" font-weight="700" text-anchor="start" fill="#124cdb">验证与修正    /    VERIFIER</text>
+<text x="42" y="229" font-family="Noto Sans CJK SC" font-size="55" font-weight="700" text-anchor="start" fill="#0e1e39">让程序找重复</text>
+<rect x="42" y="765" width="636" height="96" rx="20" fill="#edf3ff"/>
+<rect x="42" y="790" width="7" height="46" rx="3" fill="#124cdb"/>
+<text x="362" y="825" font-family="Noto Sans CJK SC" font-size="35" font-weight="700" text-anchor="middle" fill="#0e1e39">修完后，再跑一遍检查。</text>
+<text x="141" y="349" font-family="Noto Sans CJK SC" font-size="30" font-weight="700" text-anchor="middle" fill="#124cdb">01</text>
+<clipPath id="c24"><rect x="50" y="378" width="182" height="182"/></clipPath><image xlink:href="../../src/items.jpg" x="-314" y="378" width="728" height="728" clip-path="url(#c24)"/>
+<path d="M232 470 L264 470" stroke="#ff7724" stroke-width="4" stroke-linecap="round"/>
+<path d="M264 470 L252 460" stroke="#ff7724" stroke-width="4" stroke-linecap="round"/>
+<path d="M264 470 L252 480" stroke="#ff7724" stroke-width="4" stroke-linecap="round"/>
+<text x="141" y="637.0" font-family="Noto Sans CJK SC" font-size="35" font-weight="700" text-anchor="middle" fill="#0e1e39">按座分组</text>
+<text x="360" y="349" font-family="Noto Sans CJK SC" font-size="30" font-weight="700" text-anchor="middle" fill="#124cdb">02</text>
+<clipPath id="c30"><rect x="269" y="378" width="182" height="182"/></clipPath><image xlink:href="../../src/items.jpg" x="-277" y="378" width="728" height="728" clip-path="url(#c30)"/>
+<path d="M451 470 L483 470" stroke="#ff7724" stroke-width="4" stroke-linecap="round"/>
+<path d="M483 470 L471 460" stroke="#ff7724" stroke-width="4" stroke-linecap="round"/>
+<path d="M483 470 L471 480" stroke="#ff7724" stroke-width="4" stroke-linecap="round"/>
+<text x="360" y="637.0" font-family="Noto Sans CJK SC" font-size="35" font-weight="700" text-anchor="middle" fill="#0e1e39">找重复项</text>
+<text x="579" y="349" font-family="Noto Sans CJK SC" font-size="30" font-weight="700" text-anchor="middle" fill="#124cdb">03</text>
+<clipPath id="c36"><rect x="488" y="378" width="182" height="182"/></clipPath><image xlink:href="../../src/items.jpg" x="124" y="-168" width="728" height="728" clip-path="url(#c36)"/>
+<text x="579" y="637.0" font-family="Noto Sans CJK SC" font-size="35" font-weight="700" text-anchor="middle" fill="#0e1e39">反馈修复</text>
+</svg>

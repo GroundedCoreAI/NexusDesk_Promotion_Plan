@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="1920" viewBox="0 0 720 960">
+<rect x="0" y="0" width="720" height="960" rx="0" fill="#ffffff"/>
+<rect x="46" y="39" width="28" height="28" rx="7" fill="#124cdb"/>
+<circle cx="68" cy="44" r="5" fill="#ff7724"/>
+<text x="88" y="62" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" text-anchor="start" fill="#0e1e39">AI 创业实验室</text>
+<text x="674" y="61" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" text-anchor="end" fill="#0e1e39">图解 AI    /    EP 06</text>
+<rect x="46" y="88" width="628" height="2" rx="0" fill="#ccd7eb"/>
+<rect x="46" y="874" width="628" height="2" rx="0" fill="#ccd7eb"/>
+<text x="46" y="924" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" text-anchor="start" fill="#0e1e39">NexusDesk</text>
+<rect x="254" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="281" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="308" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="335" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="362" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="389" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="416" y="912" width="21" height="6" rx="3" fill="#ff7724"/>
+<rect x="443" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<text x="674" y="924" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" text-anchor="end" fill="#0e1e39">07  /  08</text>
+<text x="46" y="146" font-family="Noto Sans CJK SC" font-size="25" font-weight="700" text-anchor="start" fill="#124cdb">工具调用    /    TOOL CALLING</text>
+<text x="42" y="229" font-family="Noto Sans CJK SC" font-size="55" font-weight="700" text-anchor="start" fill="#0e1e39">断开连接试试</text>
+<rect x="42" y="765" width="636" height="96" rx="20" fill="#edf3ff"/>
+<rect x="42" y="790" width="7" height="46" rx="3" fill="#124cdb"/>
+<text x="362" y="825" font-family="Noto Sans CJK SC" font-size="35" font-weight="700" text-anchor="middle" fill="#0e1e39">查不到，就别沿用昨天的数。</text>
+<clipPath id="c23"><rect x="46" y="342" width="265" height="265"/></clipPath><image xlink:href="../../src/poses.png" x="-749" y="342" width="1060" height="1060" clip-path="url(#c23)"/>
+<clipPath id="c24"><rect x="339" y="293" width="123" height="123"/></clipPath><image xlink:href="../../src/items.jpg" x="216" y="-76" width="492" height="492" clip-path="url(#c24)"/>
+<text x="566" y="371.0" font-family="Noto Sans CJK SC" font-size="30" font-weight="700" text-anchor="middle" fill="#0e1e39">接通时查人数</text>
+<clipPath id="c26"><rect x="339" y="495" width="123" height="123"/></clipPath><image xlink:href="../../src/tools.jpg" x="-30" y="372" width="492" height="492" clip-path="url(#c26)"/>
+<text x="566" y="573.0" font-family="Noto Sans CJK SC" font-size="30" font-weight="700" text-anchor="middle" fill="#0e1e39">断开后报失败</text>
+<rect x="324" y="291" width="2" height="399" rx="0" fill="#ccd7eb"/>
+<text x="360" y="721" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" text-anchor="middle" fill="#465977">NexusDesk  ·  模拟实验</text>
+</svg>

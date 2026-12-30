@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="1920" viewBox="0 0 720 960">
+<rect x="0" y="0" width="720" height="960" rx="0" fill="#ffffff"/>
+<rect x="46" y="39" width="28" height="28" rx="7" fill="#124cdb"/>
+<circle cx="68" cy="44" r="5" fill="#ff7724"/>
+<text x="88" y="62" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" text-anchor="start" fill="#0e1e39">AI 创业实验室</text>
+<text x="674" y="61" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" text-anchor="end" fill="#0e1e39">图解 AI    /    EP 19</text>
+<rect x="46" y="88" width="628" height="2" rx="0" fill="#ccd7eb"/>
+<rect x="46" y="874" width="628" height="2" rx="0" fill="#ccd7eb"/>
+<text x="46" y="924" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" text-anchor="start" fill="#0e1e39">NexusDesk</text>
+<rect x="254" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="281" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="308" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="335" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="362" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="389" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="416" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="443" y="912" width="21" height="6" rx="3" fill="#ff7724"/>
+<text x="674" y="924" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" text-anchor="end" fill="#0e1e39">08  /  08</text>
+<text x="46" y="146" font-family="Noto Sans CJK SC" font-size="25" font-weight="700" text-anchor="start" fill="#124cdb">运行评测    /    EVALS</text>
+<text x="42" y="229" font-family="Noto Sans CJK SC" font-size="55" font-weight="700" text-anchor="start" fill="#0e1e39">负责人看哪几项？</text>
+<rect x="42" y="765" width="636" height="96" rx="20" fill="#edf3ff"/>
+<rect x="42" y="790" width="7" height="46" rx="3" fill="#124cdb"/>
+<text x="362" y="825" font-family="Noto Sans CJK SC" font-size="35" font-weight="700" text-anchor="middle" fill="#0e1e39">另列仍需人决定的事项。</text>
+<text x="191" y="311" font-family="Noto Sans CJK SC" font-size="31" font-weight="700" text-anchor="middle" fill="#124cdb">结果</text>
+<clipPath id="c24"><rect x="71" y="347" width="240" height="240"/></clipPath><image xlink:href="../../src/tools.jpg" x="-409" y="347" width="960" height="960" clip-path="url(#c24)"/>
+<rect x="46" y="616" width="290" height="86" rx="15" fill="#e1ebff"/>
+<text x="191.0" y="670.55" font-family="Noto Sans CJK SC" font-size="33" font-weight="700" text-anchor="middle" fill="#124cdb">几件合格</text>
+<text x="529" y="311" font-family="Noto Sans CJK SC" font-size="31" font-weight="700" text-anchor="middle" fill="#124cdb">投入</text>
+<clipPath id="c28"><rect x="409" y="347" width="240" height="240"/></clipPath><image xlink:href="../../src/tools.jpg" x="409" y="-373" width="960" height="960" clip-path="url(#c28)"/>
+<rect x="384" y="616" width="290" height="86" rx="15" fill="#124cdb"/>
+<text x="529.0" y="670.55" font-family="Noto Sans CJK SC" font-size="33" font-weight="700" text-anchor="middle" fill="#ffffff">一共花多少</text>
+<rect x="359" y="291" width="2" height="424" rx="0" fill="#ccd7eb"/>
+</svg>

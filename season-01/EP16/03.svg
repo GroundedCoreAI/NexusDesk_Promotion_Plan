@@ -1,1 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="1920" viewBox="0 0 720 960"><defs><linearGradient id="sky" x2="0.8" y2="1"><stop stop-color="#deebff"/><stop offset=".68" stop-color="#fff"/></linearGradient></defs><rect x="0" y="0" width="720" height="960" rx="0" fill="#124cdb"/><rect x="48" y="36" width="32" height="32" rx="8" fill="#ffffff"/><circle cx="71" cy="44" r="5" fill="#ff7724"/><text x="92" y="62" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" text-anchor="start" fill="#ffffff">AI 创业实验室</text><text x="672" y="61" font-family="Noto Sans CJK SC" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">EP 16   /   多智能体</text><rect x="48" y="91" width="624" height="2" rx="0" fill="#748dc7"/><rect x="48" y="874" width="624" height="2" rx="0" fill="#748dc7"/><text x="48" y="922" font-family="Noto Sans CJK SC" font-size="20" font-weight="700" text-anchor="start" fill="#ffffff">NexusDesk</text><rect x="420" y="909" width="16" height="6" rx="3" fill="#748dc7"/><rect x="440" y="909" width="16" height="6" rx="3" fill="#748dc7"/><rect x="460" y="909" width="16" height="6" rx="3" fill="#ff7724"/><rect x="480" y="909" width="16" height="6" rx="3" fill="#748dc7"/><rect x="500" y="909" width="16" height="6" rx="3" fill="#748dc7"/><rect x="520" y="909" width="16" height="6" rx="3" fill="#748dc7"/><rect x="540" y="909" width="16" height="6" rx="3" fill="#748dc7"/><rect x="560" y="909" width="16" height="6" rx="3" fill="#748dc7"/><text x="672" y="922" font-family="Noto Sans CJK SC" font-size="21" font-weight="700" text-anchor="end" fill="#ffffff">03 / 08</text><rect x="50" y="138" width="8" height="24" rx="0" fill="#ff7724"/><text x="72" y="159" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" text-anchor="start" fill="#ffca82">图解原理</text><text x="671" y="158" font-family="Noto Sans CJK SC" font-size="19" font-weight="400" text-anchor="end" fill="#ffffff">拾光灯发布会   /   模拟案例</text><text x="45" y="245" font-family="Noto Sans CJK SC" font-size="57" font-weight="700" text-anchor="start" fill="#ffffff">一条链，怎么拆？</text><rect x="70" y="426" width="580" height="4" rx="0" fill="#a8cafa"/><circle cx="143" cy="428" r="94" fill="#ffffff"/><text x="143" y="405" font-family="Noto Sans CJK SC" font-size="21" font-weight="700" text-anchor="middle" fill="#124cdb">01</text><text x="143" y="463" font-family="Noto Sans CJK SC" font-size="35" font-weight="700" text-anchor="middle" fill="#0e1e39">核实人数</text><circle cx="360" cy="428" r="94" fill="#ffffff"/><text x="360" y="405" font-family="Noto Sans CJK SC" font-size="21" font-weight="700" text-anchor="middle" fill="#124cdb">02</text><text x="360" y="463" font-family="Noto Sans CJK SC" font-size="35" font-weight="700" text-anchor="middle" fill="#0e1e39">分配座位</text><circle cx="577" cy="428" r="94" fill="#ffc57d"/><text x="577" y="405" font-family="Noto Sans CJK SC" font-size="21" font-weight="700" text-anchor="middle" fill="#124cdb">03</text><text x="577" y="463" font-family="Noto Sans CJK SC" font-size="35" font-weight="700" text-anchor="middle" fill="#0e1e39">制作座签</text><text x="49" y="683.24" font-family="Noto Sans CJK SC" font-size="34" font-weight="400" text-anchor="start" fill="#ffffff">座签依赖座位表，座位表依赖人数。前一</text><text x="49" y="734.24" font-family="Noto Sans CJK SC" font-size="34" font-weight="400" text-anchor="start" fill="#ffffff">步没定，后一步只能等。让同一个助手保</text><text x="49" y="785.24" font-family="Noto Sans CJK SC" font-size="34" font-weight="400" text-anchor="start" fill="#ffffff">留完整上下文，可能更省沟通。</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="1920" viewBox="0 0 720 960">
+<rect x="0" y="0" width="720" height="960" rx="0" fill="#f5f7fc"/>
+<rect x="46" y="39" width="28" height="28" rx="7" fill="#124cdb"/>
+<circle cx="68" cy="44" r="5" fill="#ff7724"/>
+<text x="88" y="62" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" text-anchor="start" fill="#0e1e39">AI 创业实验室</text>
+<text x="674" y="61" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" text-anchor="end" fill="#0e1e39">图解 AI    /    EP 16</text>
+<rect x="46" y="88" width="628" height="2" rx="0" fill="#ccd7eb"/>
+<rect x="46" y="874" width="628" height="2" rx="0" fill="#ccd7eb"/>
+<text x="46" y="924" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" text-anchor="start" fill="#0e1e39">NexusDesk</text>
+<rect x="254" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="281" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="308" y="912" width="21" height="6" rx="3" fill="#ff7724"/>
+<rect x="335" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="362" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="389" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="416" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="443" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<text x="674" y="924" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" text-anchor="end" fill="#0e1e39">03  /  08</text>
+<text x="46" y="146" font-family="Noto Sans CJK SC" font-size="25" font-weight="700" text-anchor="start" fill="#124cdb">多智能体    /    MULTI-AGENT</text>
+<text x="42" y="229" font-family="Noto Sans CJK SC" font-size="55" font-weight="700" text-anchor="start" fill="#0e1e39">一条链，怎么拆？</text>
+<text x="360" y="295" font-family="Noto Sans CJK SC" font-size="32" font-weight="700" text-anchor="middle" fill="#124cdb">后一步要用前一步的结果。</text>
+<rect x="46" y="331" width="628" height="259" rx="20" fill="#ffffff"/>
+<circle cx="153" cy="441" r="83" fill="#e1ebff"/>
+<text x="153" y="411" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" text-anchor="middle" fill="#124cdb">01</text>
+<text x="153" y="467.0" font-family="Noto Sans CJK SC" font-size="27" font-weight="700" text-anchor="middle" fill="#0e1e39">核实人数</text>
+<path d="M240 441 L269 441" stroke="#ff7724" stroke-width="4" stroke-linecap="round"/>
+<path d="M269 441 L257 431" stroke="#ff7724" stroke-width="4" stroke-linecap="round"/>
+<path d="M269 441 L257 451" stroke="#ff7724" stroke-width="4" stroke-linecap="round"/>
+<circle cx="360" cy="441" r="83" fill="#e1ebff"/>
+<text x="360" y="411" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" text-anchor="middle" fill="#124cdb">02</text>
+<text x="360" y="467.0" font-family="Noto Sans CJK SC" font-size="27" font-weight="700" text-anchor="middle" fill="#0e1e39">分配座位</text>
+<path d="M447 441 L476 441" stroke="#ff7724" stroke-width="4" stroke-linecap="round"/>
+<path d="M476 441 L464 431" stroke="#ff7724" stroke-width="4" stroke-linecap="round"/>
+<path d="M476 441 L464 451" stroke="#ff7724" stroke-width="4" stroke-linecap="round"/>
+<circle cx="567" cy="441" r="83" fill="#ffebcf"/>
+<text x="567" y="411" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" text-anchor="middle" fill="#124cdb">03</text>
+<text x="567" y="467.0" font-family="Noto Sans CJK SC" font-size="27" font-weight="700" text-anchor="middle" fill="#0e1e39">制作座签</text>
+<text x="153" y="565" font-family="Noto Sans CJK SC" font-size="25" font-weight="700" text-anchor="middle" fill="#465977">确认名单</text>
+<text x="360" y="565" font-family="Noto Sans CJK SC" font-size="25" font-weight="700" text-anchor="middle" fill="#465977">锁定座位</text>
+<text x="567" y="565" font-family="Noto Sans CJK SC" font-size="25" font-weight="700" text-anchor="middle" fill="#465977">印座位号</text>
+<text x="48" y="693.5799999999999" font-family="Noto Sans CJK SC" font-size="34" font-weight="400" text-anchor="start" fill="#0e1e39">座签依赖座位表，座位表依赖人数。前一</text>
+<text x="48" y="743.9" font-family="Noto Sans CJK SC" font-size="34" font-weight="400" text-anchor="start" fill="#0e1e39">步没定，后一步只能等。让同一个助手保</text>
+<text x="48" y="794.22" font-family="Noto Sans CJK SC" font-size="34" font-weight="400" text-anchor="start" fill="#0e1e39">留完整上下文，可能更省沟通。</text>
+</svg>

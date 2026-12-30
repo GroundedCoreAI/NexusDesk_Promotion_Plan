@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="1920" viewBox="0 0 720 960">
+<rect x="0" y="0" width="720" height="960" rx="0" fill="#ffffff"/>
+<rect x="46" y="39" width="28" height="28" rx="7" fill="#124cdb"/>
+<circle cx="68" cy="44" r="5" fill="#ff7724"/>
+<text x="88" y="62" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" text-anchor="start" fill="#0e1e39">AI 创业实验室</text>
+<text x="674" y="61" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" text-anchor="end" fill="#0e1e39">图解 AI    /    EP 07</text>
+<rect x="46" y="88" width="628" height="2" rx="0" fill="#ccd7eb"/>
+<rect x="46" y="874" width="628" height="2" rx="0" fill="#ccd7eb"/>
+<text x="46" y="924" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" text-anchor="start" fill="#0e1e39">NexusDesk</text>
+<rect x="254" y="912" width="21" height="6" rx="3" fill="#ff7724"/>
+<rect x="281" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="308" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="335" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="362" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="389" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="416" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="443" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<text x="674" y="924" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" text-anchor="end" fill="#0e1e39">01  /  08</text>
+<text x="46" y="146" font-family="Noto Sans CJK SC" font-size="25" font-weight="700" text-anchor="start" fill="#124cdb">RAG · 检索增强生成</text>
+<text x="41" y="257" font-family="Noto Sans CJK SC" font-size="88" font-weight="700" text-anchor="start" fill="#0e1e39">给 AI 一百页</text>
+<text x="41" y="365" font-family="Noto Sans CJK SC" font-size="88" font-weight="700" text-anchor="start" fill="#124cdb">它怎么找答案？</text>
+<clipPath id="c21"><rect x="40" y="415" width="408" height="408"/></clipPath><image xlink:href="../../src/poses.png" x="40" y="7" width="1632" height="1632" clip-path="url(#c21)"/>
+<clipPath id="c22"><rect x="458" y="468" width="191" height="191"/></clipPath><image xlink:href="../../src/items.jpg" x="-115" y="277" width="764" height="764" clip-path="url(#c22)"/>
+<rect x="432" y="691" width="238" height="75" rx="15" fill="#124cdb"/>
+<text x="551.0" y="739.35" font-family="Noto Sans CJK SC" font-size="31" font-weight="700" text-anchor="middle" fill="#ffffff">检索增强生成</text>
+</svg>

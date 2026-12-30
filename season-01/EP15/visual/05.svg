@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="1920" viewBox="0 0 720 960">
+<rect x="0" y="0" width="720" height="960" rx="0" fill="#ffffff"/>
+<rect x="46" y="39" width="28" height="28" rx="7" fill="#124cdb"/>
+<circle cx="68" cy="44" r="5" fill="#ff7724"/>
+<text x="88" y="62" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" text-anchor="start" fill="#0e1e39">AI 创业实验室</text>
+<text x="674" y="61" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" text-anchor="end" fill="#0e1e39">图解 AI    /    EP 15</text>
+<rect x="46" y="88" width="628" height="2" rx="0" fill="#ccd7eb"/>
+<rect x="46" y="874" width="628" height="2" rx="0" fill="#ccd7eb"/>
+<text x="46" y="924" font-family="Noto Sans CJK SC" font-size="23" font-weight="700" text-anchor="start" fill="#0e1e39">NexusDesk</text>
+<rect x="254" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="281" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="308" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="335" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="362" y="912" width="21" height="6" rx="3" fill="#ff7724"/>
+<rect x="389" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="416" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<rect x="443" y="912" width="21" height="6" rx="3" fill="#ccd7eb"/>
+<text x="674" y="924" font-family="Noto Sans CJK SC" font-size="22" font-weight="700" text-anchor="end" fill="#0e1e39">05  /  08</text>
+<text x="46" y="146" font-family="Noto Sans CJK SC" font-size="25" font-weight="700" text-anchor="start" fill="#124cdb">验证与修正    /    VERIFIER</text>
+<text x="42" y="229" font-family="Noto Sans CJK SC" font-size="55" font-weight="700" text-anchor="start" fill="#0e1e39">换到隔壁就好？</text>
+<rect x="42" y="765" width="636" height="96" rx="20" fill="#edf3ff"/>
+<rect x="42" y="790" width="7" height="46" rx="3" fill="#124cdb"/>
+<text x="362" y="825" font-family="Noto Sans CJK SC" font-size="35" font-weight="700" text-anchor="middle" fill="#0e1e39">改一格，也要重查整张表。</text>
+<clipPath id="c23"><rect x="91" y="318" width="228" height="228"/></clipPath><image xlink:href="../../src/tools.jpg" x="91" y="-138" width="912" height="912" clip-path="url(#c23)"/>
+<text x="205" y="627.0" font-family="Noto Sans CJK SC" font-size="33" font-weight="700" text-anchor="middle" fill="#0e1e39">B12 重复</text>
+<clipPath id="c25"><rect x="400" y="318" width="228" height="228"/></clipPath><image xlink:href="../../src/tools.jpg" x="400" y="-138" width="912" height="912" clip-path="url(#c25)"/>
+<text x="514" y="627.0" font-family="Noto Sans CJK SC" font-size="33" font-weight="700" text-anchor="middle" fill="#0e1e39">B13 也有人</text>
+<path d="M333 435 L386 435" stroke="#ff7724" stroke-width="4" stroke-linecap="round"/>
+<path d="M386 435 L374 425" stroke="#ff7724" stroke-width="4" stroke-linecap="round"/>
+<path d="M386 435 L374 445" stroke="#ff7724" stroke-width="4" stroke-linecap="round"/>
+</svg>
