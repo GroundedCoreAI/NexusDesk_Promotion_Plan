@@ -1,47 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1920" viewBox="0 0 720 960">
-<rect x="0" y="0" width="720" height="960" rx="0" fill="#F5F7FC"/>
-<rect x="46" y="39" width="28" height="28" rx="7" fill="#154FE6"/>
-<circle cx="68" cy="44" r="5" fill="#FF712D"/>
-<text x="88" y="62" font-size="23" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">AI 创业实验室</text>
-<text x="674" y="61" font-size="22" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">图解 AI    /    EP 01</text>
-<rect x="46" y="88" width="628" height="2" rx="0" fill="#ccd5e6"/>
-<text x="46" y="144" font-size="24" fill="#154FE6" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">04    /    自注意力    SELF-ATTENTION</text>
-<text x="43" y="224" font-size="53" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">同一个苹果，两种意思</text>
-<text x="46" y="288" font-size="30" fill="#465977" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start">两句里的「苹果」起初查到同一行向量。</text>
-<rect x="46" y="874" width="628" height="2" rx="0" fill="#ccd5e6"/>
-<text x="46" y="924" font-size="23" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">NexusDesk</text>
-<rect x="254" y="912" width="21" height="6" rx="3" fill="#becde9"/>
-<rect x="281" y="912" width="21" height="6" rx="3" fill="#becde9"/>
-<rect x="308" y="912" width="21" height="6" rx="3" fill="#becde9"/>
-<rect x="335" y="912" width="21" height="6" rx="3" fill="#becde9"/>
-<rect x="362" y="912" width="21" height="6" rx="3" fill="#FF712D"/>
-<rect x="389" y="912" width="21" height="6" rx="3" fill="#becde9"/>
-<rect x="416" y="912" width="21" height="6" rx="3" fill="#becde9"/>
-<rect x="443" y="912" width="21" height="6" rx="3" fill="#becde9"/>
-<text x="674" y="924" font-size="22" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">05  /  08</text>
-<rect x="46" y="330" width="628" height="146" rx="18" fill="#FFFFFF"/>
-<text x="70" y="436" font-size="33" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">我</text>
-<rect x="117" y="388" width="159" height="67" rx="12" fill="#DFE9FF"/>
-<text x="196.5" y="433.4" font-size="34" fill="#154FE6" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">咬了一口</text>
-<rect x="317" y="388" width="99" height="67" rx="12" fill="#102040"/>
-<text x="366.5" y="434.45" font-size="37" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">苹果</text>
-<path d="M194 379 Q278 316 366 379" fill="none" stroke="#FF712D" stroke-width="5" stroke-linecap="round" opacity="1"/>
-<path d="M439 422 L508 422" fill="none" stroke="#154FE6" stroke-width="4" stroke-linecap="round" opacity="1"/>
-<path d="M508 422 l-9.553005582588671 7.262236868832474" fill="none" stroke="#154FE6" stroke-width="4" stroke-linecap="round" opacity="1"/>
-<path d="M508 422 l-9.553005582588671 -7.262236868832474" fill="none" stroke="#154FE6" stroke-width="4" stroke-linecap="round" opacity="1"/>
-<text x="539" y="435" font-size="38" fill="#154FE6" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">水果</text>
-<rect x="46" y="492" width="628" height="146" rx="18" fill="#FFFFFF"/>
-<text x="70" y="598" font-size="33" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">我</text>
-<rect x="117" y="550" width="159" height="67" rx="12" fill="#DFE9FF"/>
-<text x="196.5" y="595.4" font-size="34" fill="#154FE6" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">投资了</text>
-<rect x="317" y="550" width="99" height="67" rx="12" fill="#102040"/>
-<text x="366.5" y="596.45" font-size="37" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">苹果</text>
-<path d="M194 541 Q278 478 366 541" fill="none" stroke="#FF712D" stroke-width="5" stroke-linecap="round" opacity="1"/>
-<path d="M439 584 L508 584" fill="none" stroke="#154FE6" stroke-width="4" stroke-linecap="round" opacity="1"/>
-<path d="M508 584 l-9.553005582588671 7.262236868832474" fill="none" stroke="#154FE6" stroke-width="4" stroke-linecap="round" opacity="1"/>
-<path d="M508 584 l-9.553005582588671 -7.262236868832474" fill="none" stroke="#154FE6" stroke-width="4" stroke-linecap="round" opacity="1"/>
-<text x="539" y="597" font-size="38" fill="#154FE6" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">公司</text>
-<text x="360" y="679" font-size="21" fill="#465977" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">连线标出语境线索，并非实测的注意力权重</text>
-<text x="46" y="750" font-size="35" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">Transformer 靠自注意力读前文。</text>
-<text x="46" y="802" font-size="28" fill="#102040" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start">「咬」和「投资」等线索会按不同权重汇入向量。</text>
-<text x="46" y="846" font-size="28" fill="#102040" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start">经过多层计算，两处「苹果」的表示就有了区别。</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="2560" viewBox="0 0 720 1280">
+    <defs><linearGradient id="shade" x1="0%" x2="0%" y1="0%" y2="100%">
+    <stop stop-color="#000916" stop-opacity=".52"/><stop offset=".27" stop-color="#000916" stop-opacity="0"/>
+    <stop offset=".55" stop-color="#000916" stop-opacity="0"/><stop offset=".70" stop-color="#000916" stop-opacity="0.68"/>
+    <stop offset=".79" stop-color="#000916" stop-opacity=".92"/><stop offset="1" stop-color="#000916" stop-opacity="1"/>
+    </linearGradient></defs>
+    <image xlink:href="stills/05.jpg" width="720" height="1280" preserveAspectRatio="xMidYMid slice"/>
+    <rect width="720" height="1280" fill="url(#shade)"/>
+<text x="46" y="81" font-size="24" fill="#89E4FF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">自注意力    /    SELF-ATTENTION</text>
+<text x="672" y="81" font-size="23" fill="#D9E7F3" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">EP 01   /   05</text>
+<rect x="46" y="116" width="46" height="4" rx="0" fill="#FFCA80"/>
+<text x="43" y="211" font-size="58" fill="#F6FBFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">同一个苹果，两种意思</text>
+<text x="46" y="277" font-size="32" fill="#D9E7F3" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start">两句里的「苹果」起初查到同一组数。</text>
+<text x="46" y="1214" font-size="21" fill="#9EB5C9" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">NexusDesk    /    AI 创业实验室</text>
+<text x="672" y="1214" font-size="21" fill="#9EB5C9" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">05   /   08</text>
+<text x="46" y="924" font-size="34" fill="#FFCA80" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">我咬了一口苹果</text>
+<text x="674" y="924" font-size="34" fill="#89E4FF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">我投资了苹果</text>
+<text x="46" y="980" font-size="34" fill="#F6FBFF" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start">「咬」指向水果，「投资」指向公司。</text>
+<text x="46" y="1033" font-size="34" fill="#F6FBFF" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start">Transformer 的自注意力机制会给前文</text>
+<text x="46" y="1086" font-size="34" fill="#F6FBFF" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start">线索分配权重。经过多层计算，两处</text>
+<text x="46" y="1139" font-size="34" fill="#F6FBFF" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start">「苹果」的向量就有了区别。</text></svg>

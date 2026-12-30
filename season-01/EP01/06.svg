@@ -1,43 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1920" viewBox="0 0 720 960">
-<rect x="0" y="0" width="720" height="960" rx="0" fill="#102040"/>
-<rect x="46" y="39" width="28" height="28" rx="7" fill="#FFB451"/>
-<circle cx="68" cy="44" r="5" fill="#FF712D"/>
-<text x="88" y="62" font-size="23" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">AI 创业实验室</text>
-<text x="674" y="61" font-size="22" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">图解 AI    /    EP 01</text>
-<rect x="46" y="88" width="628" height="2" rx="0" fill="#425677"/>
-<text x="46" y="144" font-size="24" fill="#FFB451" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">05    /    生成下一块    DECODING</text>
-<text x="43" y="224" font-size="53" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">为什么这次接了「甜」？</text>
-<text x="46" y="288" font-size="27" fill="#c8d8ff" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start">读到「很」时，模型已结合前文，给每种接法打分。</text>
-<rect x="46" y="874" width="628" height="2" rx="0" fill="#425677"/>
-<text x="46" y="924" font-size="23" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">NexusDesk</text>
-<rect x="254" y="912" width="21" height="6" rx="3" fill="#778eb6"/>
-<rect x="281" y="912" width="21" height="6" rx="3" fill="#778eb6"/>
-<rect x="308" y="912" width="21" height="6" rx="3" fill="#778eb6"/>
-<rect x="335" y="912" width="21" height="6" rx="3" fill="#778eb6"/>
-<rect x="362" y="912" width="21" height="6" rx="3" fill="#778eb6"/>
-<rect x="389" y="912" width="21" height="6" rx="3" fill="#FF712D"/>
-<rect x="416" y="912" width="21" height="6" rx="3" fill="#778eb6"/>
-<rect x="443" y="912" width="21" height="6" rx="3" fill="#778eb6"/>
-<text x="674" y="924" font-size="22" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">06  /  08</text>
-<rect x="46" y="334" width="628" height="338" rx="22" fill="#1c355f"/>
-<text x="77" y="393" font-size="33" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">我咬了一口苹果，味道很</text>
-<text x="77" y="456" font-size="28" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">甜</text>
-<rect x="164" y="432" width="378" height="24" rx="6" fill="#38527e"/>
-<rect x="164" y="432" width="226.8" height="24" rx="6" fill="#FFB451"/>
-<text x="640" y="455" font-size="28" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">60%</text>
-<text x="77" y="510" font-size="28" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">酸</text>
-<rect x="164" y="486" width="378" height="24" rx="6" fill="#38527e"/>
-<rect x="164" y="486" width="94.5" height="24" rx="6" fill="#7aacff"/>
-<text x="640" y="509" font-size="28" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">25%</text>
-<text x="77" y="564" font-size="28" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">怪</text>
-<rect x="164" y="540" width="378" height="24" rx="6" fill="#38527e"/>
-<rect x="164" y="540" width="18.9" height="24" rx="6" fill="#7aacff"/>
-<text x="640" y="563" font-size="28" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">5%</text>
-<text x="77" y="618" font-size="28" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">其他</text>
-<rect x="164" y="594" width="378" height="24" rx="6" fill="#38527e"/>
-<rect x="164" y="594" width="37.8" height="24" rx="6" fill="#7aacff"/>
-<text x="640" y="617" font-size="28" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">10%</text>
-<text x="360" y="651" font-size="20" fill="#c8d8ff" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">示意分布  ·  「其他」合并了词表中剩余的候选项</text>
-<text x="46" y="737" font-size="35" fill="#FFB451" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">分数转成概率后，怎么选？</text>
-<text x="46" y="791" font-size="30" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start">每次取最高的，就选「甜」。按概率抽取，</text>
-<text x="46" y="836" font-size="24" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start">也可能抽到「酸」。60% 说的是接法，不能证明苹果甜。</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="2560" viewBox="0 0 720 1280">
+    <defs><linearGradient id="shade" x1="0%" x2="0%" y1="0%" y2="100%">
+    <stop stop-color="#000916" stop-opacity=".52"/><stop offset=".27" stop-color="#000916" stop-opacity="0"/>
+    <stop offset=".55" stop-color="#000916" stop-opacity="0"/><stop offset=".70" stop-color="#000916" stop-opacity="0.68"/>
+    <stop offset=".79" stop-color="#000916" stop-opacity=".92"/><stop offset="1" stop-color="#000916" stop-opacity="1"/>
+    </linearGradient></defs>
+    <image xlink:href="stills/06.jpg" width="720" height="1280" preserveAspectRatio="xMidYMid slice"/>
+    <rect width="720" height="1280" fill="url(#shade)"/>
+<text x="46" y="81" font-size="24" fill="#89E4FF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">选择下一块    /    DECODING</text>
+<text x="672" y="81" font-size="23" fill="#D9E7F3" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">EP 01   /   06</text>
+<rect x="46" y="116" width="46" height="4" rx="0" fill="#FFCA80"/>
+<text x="43" y="211" font-size="57" fill="#F6FBFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">为什么这次接了「甜」？</text>
+<text x="46" y="277" font-size="29" fill="#D9E7F3" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start">读到「很」时，模型结合前文给每种接法打分。</text>
+<text x="46" y="1214" font-size="21" fill="#9EB5C9" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">NexusDesk    /    AI 创业实验室</text>
+<text x="672" y="1214" font-size="21" fill="#9EB5C9" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">06   /   08</text>
+<text x="46" y="813" font-size="29" fill="#F6FBFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">甜</text>
+<rect x="140" y="795" width="400" height="12" rx="0" fill="#233E58"/>
+<rect x="140" y="795" width="240" height="12" rx="0" fill="#FFCA80"/>
+<text x="668" y="813" font-size="29" fill="#FFCA80" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">60%</text>
+<text x="46" y="860" font-size="29" fill="#F6FBFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">酸</text>
+<rect x="140" y="842" width="400" height="12" rx="0" fill="#233E58"/>
+<rect x="140" y="842" width="100" height="12" rx="0" fill="#89E4FF"/>
+<text x="668" y="860" font-size="29" fill="#F6FBFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">25%</text>
+<text x="46" y="907" font-size="29" fill="#F6FBFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">怪</text>
+<rect x="140" y="889" width="400" height="12" rx="0" fill="#233E58"/>
+<rect x="140" y="889" width="20" height="12" rx="0" fill="#89E4FF"/>
+<text x="668" y="907" font-size="29" fill="#F6FBFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">5%</text>
+<text x="46" y="954" font-size="29" fill="#F6FBFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">其他</text>
+<rect x="140" y="936" width="400" height="12" rx="0" fill="#233E58"/>
+<rect x="140" y="936" width="40" height="12" rx="0" fill="#89E4FF"/>
+<text x="668" y="954" font-size="29" fill="#F6FBFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">10%</text>
+<text x="46" y="1002" font-size="23" fill="#D9E7F3" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start">概率示意  /  「其他」为剩余候选项之和</text>
+<text x="46" y="1058" font-size="34" fill="#F6FBFF" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start">分数转成概率后，取最高项就选「甜」。</text>
+<text x="46" y="1107" font-size="34" fill="#F6FBFF" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start">按概率抽取，也可能选到「酸」。</text>
+<text x="46" y="1156" font-size="34" fill="#F6FBFF" font-family="Noto Sans CJK SC" font-weight="400" text-anchor="start">60% 说的是接法，不能证明苹果甜。</text></svg>
