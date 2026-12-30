@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="1920" viewBox="0 0 720 960">
+<rect x="0" y="0" width="720" height="960" rx="0" fill="#FFFFFF"/>
+<rect x="44" y="43" width="29" height="29" rx="8" fill="#154FE6"/>
+<circle cx="68" cy="47" r="6" fill="#FF712D"/>
+<text x="87" y="67" font-size="24" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">AI 创业实验室</text>
+<text x="674" y="67" font-size="22" fill="#465977" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">图解 AI     /     EP 01</text>
+<rect x="44" y="94" width="632" height="2" rx="0" fill="#dbe3f4"/>
+<text x="44" y="151" font-size="26" fill="#154FE6" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">大语言模型    /    8 张图看懂 AI</text>
+<text x="46" y="924" font-size="23" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">NexusDesk</text>
+<rect x="254" y="912" width="21" height="6" rx="3" fill="#FF712D"/>
+<rect x="281" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="308" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="335" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="362" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="389" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="416" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="443" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<text x="674" y="924" font-size="22" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">01  /  08</text>
+<text x="41" y="257" font-size="86" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">大模型怎么</text>
+<text x="41" y="359" font-size="91" fill="#154FE6" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">写出一句话？</text>
+<clipPath id="c0"><rect x="42" y="395" width="454" height="454"/></clipPath><image xlink:href="art.jpg" x="42" y="395" width="1362" height="1362" clip-path="url(#c0)"/>
+<rect x="469" y="449" width="183" height="92" rx="12" fill="#DFE9FF"/>
+<text x="560.5" y="510.05" font-size="43" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">苹果</text>
+<path d="M560 558 L560 611" fill="none" stroke="#FF712D" stroke-width="5" stroke-linecap="round" opacity="1"/>
+<path d="M560 611 l-7.262236868832476 -9.55300558258867" fill="none" stroke="#FF712D" stroke-width="5" stroke-linecap="round" opacity="1"/>
+<path d="M560 611 l7.262236868832473 -9.553005582588671" fill="none" stroke="#FF712D" stroke-width="5" stroke-linecap="round" opacity="1"/>
+<rect x="469" y="632" width="183" height="92" rx="12" fill="#154FE6"/>
+<text x="560.5" y="694.45" font-size="47" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">甜？</text></svg>

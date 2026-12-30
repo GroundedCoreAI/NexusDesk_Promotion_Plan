@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="1920" viewBox="0 0 720 960">
+<rect x="0" y="0" width="720" height="960" rx="0" fill="#FFFFFF"/>
+<rect x="44" y="43" width="29" height="29" rx="8" fill="#154FE6"/>
+<circle cx="68" cy="47" r="6" fill="#FF712D"/>
+<text x="87" y="67" font-size="24" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">AI 创业实验室</text>
+<text x="674" y="67" font-size="22" fill="#465977" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">图解 AI     /     EP 01</text>
+<rect x="44" y="94" width="632" height="2" rx="0" fill="#dbe3f4"/>
+<text x="44" y="151" font-size="26" fill="#154FE6" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">采样    /    Sampling</text>
+<text x="41" y="231" font-size="58" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">为什么接了「甜」？</text>
+<rect x="40" y="762" width="640" height="103" rx="20" fill="#edf3ff"/>
+<rect x="40" y="790" width="7" height="46" rx="3" fill="#154FE6"/>
+<text x="364" y="826" font-size="34" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">「甜」概率最高，也可能抽到「酸」。</text>
+<text x="46" y="924" font-size="23" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">NexusDesk</text>
+<rect x="254" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="281" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="308" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="335" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="362" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="389" y="912" width="21" height="6" rx="3" fill="#FF712D"/>
+<rect x="416" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="443" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<text x="674" y="924" font-size="22" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">06  /  08</text>
+<text x="360" y="315" font-size="39" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">我咬了一口苹果，味道很 ___</text>
+<clipPath id="c6"><rect x="29" y="353" width="271" height="271"/></clipPath><image xlink:href="art.jpg" x="29" y="-189" width="813" height="813" clip-path="url(#c6)"/>
+<text x="302" y="407" font-size="28" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">甜</text>
+<rect x="374" y="383" width="191" height="23" rx="6" fill="#DFE9FF"/>
+<rect x="374" y="383" width="114.6" height="23" rx="6" fill="#154FE6"/>
+<text x="662" y="407" font-size="28" fill="#154FE6" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">60%</text>
+<text x="302" y="474" font-size="28" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">酸</text>
+<rect x="374" y="450" width="191" height="23" rx="6" fill="#DFE9FF"/>
+<rect x="374" y="450" width="47.75" height="23" rx="6" fill="#6992e5"/>
+<text x="662" y="474" font-size="28" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">25%</text>
+<text x="302" y="541" font-size="28" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">怪</text>
+<rect x="374" y="517" width="191" height="23" rx="6" fill="#DFE9FF"/>
+<rect x="374" y="517" width="9.55" height="23" rx="6" fill="#6992e5"/>
+<text x="662" y="541" font-size="28" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">5%</text>
+<text x="302" y="608" font-size="28" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">其他</text>
+<rect x="374" y="584" width="191" height="23" rx="6" fill="#DFE9FF"/>
+<rect x="374" y="584" width="19.1" height="23" rx="6" fill="#6992e5"/>
+<text x="662" y="608" font-size="28" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">10%</text>
+<text x="360" y="698" font-size="26" fill="#465977" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">概率示意 · 按概率随机抽取</text></svg>

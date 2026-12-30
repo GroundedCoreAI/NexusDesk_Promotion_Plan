@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="1920" viewBox="0 0 720 960">
+<rect x="0" y="0" width="720" height="960" rx="0" fill="#FFFFFF"/>
+<rect x="44" y="43" width="29" height="29" rx="8" fill="#154FE6"/>
+<circle cx="68" cy="47" r="6" fill="#FF712D"/>
+<text x="87" y="67" font-size="24" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">AI 创业实验室</text>
+<text x="674" y="67" font-size="22" fill="#465977" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">图解 AI     /     EP 01</text>
+<rect x="44" y="94" width="632" height="2" rx="0" fill="#dbe3f4"/>
+<text x="44" y="151" font-size="26" fill="#154FE6" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">预测</text>
+<text x="41" y="231" font-size="58" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">你会接哪个字？</text>
+<rect x="40" y="762" width="640" height="103" rx="20" fill="#edf3ff"/>
+<rect x="40" y="790" width="7" height="46" rx="3" fill="#154FE6"/>
+<text x="364" y="826" font-size="35" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">同一句话，可以有多种接法。</text>
+<text x="46" y="924" font-size="23" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">NexusDesk</text>
+<rect x="254" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="281" y="912" width="21" height="6" rx="3" fill="#FF712D"/>
+<rect x="308" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="335" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="362" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="389" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="416" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="443" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<text x="674" y="924" font-size="22" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">02  /  08</text>
+<text x="360" y="321" font-size="41" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">我咬了一口苹果，味道很 ___</text>
+<clipPath id="c1"><rect x="153" y="343" width="318" height="318"/></clipPath><image xlink:href="art.jpg" x="-165" y="343" width="954" height="954" clip-path="url(#c1)"/>
+<path d="M420 502 Q470 380 507 380" fill="none" stroke="#154FE6" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<rect x="502" y="339" width="111" height="82" rx="12" fill="#DFE9FF"/>
+<text x="557.5" y="394.35" font-size="41" fill="#154FE6" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">甜</text>
+<path d="M420 502 Q470 505 507 505" fill="none" stroke="#154FE6" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<rect x="502" y="464" width="111" height="82" rx="12" fill="#DFE9FF"/>
+<text x="557.5" y="519.35" font-size="41" fill="#154FE6" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">酸</text>
+<path d="M420 502 Q470 630 507 630" fill="none" stroke="#154FE6" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<rect x="502" y="589" width="111" height="82" rx="12" fill="#DFE9FF"/>
+<text x="557.5" y="644.35" font-size="41" fill="#154FE6" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">怪</text></svg>

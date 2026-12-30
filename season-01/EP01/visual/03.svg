@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="1920" viewBox="0 0 720 960">
+<rect x="0" y="0" width="720" height="960" rx="0" fill="#FFFFFF"/>
+<rect x="44" y="43" width="29" height="29" rx="8" fill="#154FE6"/>
+<circle cx="68" cy="47" r="6" fill="#FF712D"/>
+<text x="87" y="67" font-size="24" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">AI 创业实验室</text>
+<text x="674" y="67" font-size="22" fill="#465977" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">图解 AI     /     EP 01</text>
+<rect x="44" y="94" width="632" height="2" rx="0" fill="#dbe3f4"/>
+<text x="44" y="151" font-size="26" fill="#154FE6" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">分词    /    Token</text>
+<text x="41" y="231" font-size="58" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">一句话，切成几块？</text>
+<rect x="40" y="762" width="640" height="103" rx="20" fill="#edf3ff"/>
+<rect x="40" y="790" width="7" height="46" rx="3" fill="#154FE6"/>
+<text x="364" y="826" font-size="35" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">每一块叫一个 Token，都有编号。</text>
+<text x="46" y="924" font-size="23" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="start">NexusDesk</text>
+<rect x="254" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="281" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="308" y="912" width="21" height="6" rx="3" fill="#FF712D"/>
+<rect x="335" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="362" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="389" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="416" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<rect x="443" y="912" width="21" height="6" rx="3" fill="#ccd8ed"/>
+<text x="674" y="924" font-size="22" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="end">03  /  08</text>
+<clipPath id="c2"><rect x="225" y="255" width="270" height="270"/></clipPath><image xlink:href="art.jpg" x="-315" y="255" width="810" height="810" clip-path="url(#c2)"/>
+<rect x="59" y="526" width="55" height="65" rx="12" fill="#DFE9FF"/>
+<text x="86.5" y="570.05" font-size="33" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">我</text>
+<path d="M86.5 605 L86.5 626" fill="none" stroke="#465977" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M86.5 626 l-7.262236868832476 -9.55300558258867" fill="none" stroke="#465977" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M86.5 626 l7.262236868832473 -9.553005582588671" fill="none" stroke="#465977" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<text x="86.5" y="674" font-size="35" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">12</text>
+<rect x="123" y="526" width="55" height="65" rx="12" fill="#DFE9FF"/>
+<text x="150.5" y="570.05" font-size="33" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">咬</text>
+<path d="M150.5 605 L150.5 626" fill="none" stroke="#465977" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M150.5 626 l-7.262236868832476 -9.55300558258867" fill="none" stroke="#465977" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M150.5 626 l7.262236868832473 -9.553005582588671" fill="none" stroke="#465977" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<text x="150.5" y="674" font-size="35" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">58</text>
+<rect x="187" y="526" width="55" height="65" rx="12" fill="#DFE9FF"/>
+<text x="214.5" y="570.05" font-size="33" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">了</text>
+<path d="M214.5 605 L214.5 626" fill="none" stroke="#465977" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M214.5 626 l-7.262236868832476 -9.55300558258867" fill="none" stroke="#465977" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M214.5 626 l7.262236868832473 -9.553005582588671" fill="none" stroke="#465977" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<text x="214.5" y="674" font-size="35" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">19</text>
+<rect x="251" y="526" width="86" height="65" rx="12" fill="#DFE9FF"/>
+<text x="294.0" y="570.05" font-size="33" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">一口</text>
+<path d="M294.0 605 L294.0 626" fill="none" stroke="#465977" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M294.0 626 l-7.262236868832476 -9.55300558258867" fill="none" stroke="#465977" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M294.0 626 l7.262236868832473 -9.553005582588671" fill="none" stroke="#465977" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<text x="294.0" y="674" font-size="35" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">72</text>
+<rect x="346" y="526" width="88" height="65" rx="12" fill="#154FE6"/>
+<text x="390.0" y="570.05" font-size="33" fill="#FFFFFF" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">苹果</text>
+<path d="M390.0 605 L390.0 626" fill="none" stroke="#154FE6" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M390.0 626 l-7.262236868832476 -9.55300558258867" fill="none" stroke="#154FE6" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M390.0 626 l7.262236868832473 -9.553005582588671" fill="none" stroke="#154FE6" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<text x="390.0" y="674" font-size="35" fill="#154FE6" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">36</text>
+<rect x="443" y="526" width="49" height="65" rx="12" fill="#DFE9FF"/>
+<text x="467.5" y="570.05" font-size="33" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">，</text>
+<path d="M467.5 605 L467.5 626" fill="none" stroke="#465977" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M467.5 626 l-7.262236868832476 -9.55300558258867" fill="none" stroke="#465977" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M467.5 626 l7.262236868832473 -9.553005582588671" fill="none" stroke="#465977" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<text x="467.5" y="674" font-size="35" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">8</text>
+<rect x="501" y="526" width="86" height="65" rx="12" fill="#DFE9FF"/>
+<text x="544.0" y="570.05" font-size="33" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">味道</text>
+<path d="M544.0 605 L544.0 626" fill="none" stroke="#465977" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M544.0 626 l-7.262236868832476 -9.55300558258867" fill="none" stroke="#465977" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M544.0 626 l7.262236868832473 -9.553005582588671" fill="none" stroke="#465977" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<text x="544.0" y="674" font-size="35" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">47</text>
+<rect x="596" y="526" width="55" height="65" rx="12" fill="#DFE9FF"/>
+<text x="623.5" y="570.05" font-size="33" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">很</text>
+<path d="M623.5 605 L623.5 626" fill="none" stroke="#465977" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M623.5 626 l-7.262236868832476 -9.55300558258867" fill="none" stroke="#465977" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<path d="M623.5 626 l7.262236868832473 -9.553005582588671" fill="none" stroke="#465977" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<text x="623.5" y="674" font-size="35" fill="#102040" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">25</text>
+<text x="360" y="727" font-size="24" fill="#465977" font-family="Noto Sans CJK SC" font-weight="700" text-anchor="middle">切分和编号仅为示例</text></svg>
